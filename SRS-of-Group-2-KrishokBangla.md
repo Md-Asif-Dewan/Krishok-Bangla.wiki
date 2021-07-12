@@ -235,6 +235,7 @@ Operating Environment for Krishok Bangla is listed below:
 * User will see a message of successful account creation after validation.
 
 
+
 2. **As a** User
 
 **I want to** log in with my username and password
@@ -250,6 +251,7 @@ Operating Environment for Krishok Bangla is listed below:
 * User can save his password so that he can directly enter into the system during his next logins.
 * System will note down the login attempts with time.
 * If the user attempts to log in unsuccessfully thrice in a day, he will get a warning message.
+
 
 
 3. **As a** Farmer
@@ -268,6 +270,7 @@ Operating Environment for Krishok Bangla is listed below:
 * Buyers (Local Dealers or International) can view the crops listed in the marketplace along with the details.
 
 
+
 4. **As a** User
 
 **I want to** Search for crops available in the marketplace
@@ -279,6 +282,7 @@ Operating Environment for Krishok Bangla is listed below:
 * Users will be able to search by Crop Category or Type.
 * Users will be able to use filters while searching to make the search results more efficient.
 * Search Filters will include Search by Date, by Price, by Available Units, etc.
+
 
 
 5. **As a** User
@@ -296,6 +300,7 @@ Operating Environment for Krishok Bangla is listed below:
 * There will also be a button beside the crop details which will re-direct the user to send a mail to the seller in their Email ID.
 
 
+
 6. **As a** Buyer
 
 **I want to** Place an Order if the product matches my interest
@@ -308,6 +313,7 @@ Operating Environment for Krishok Bangla is listed below:
 * The product that the buyer placed an order for along with the quantity and the price will be Added to the Cart.
 * Buyer may place as many order as he wants from different farmers and for different crops.
 * Buyer will be able to see everything he ordered for in his Cart including the Unit price and the Quantity.
+
 
 
 7. **As a** Buyer
@@ -326,6 +332,7 @@ Operating Environment for Krishok Bangla is listed below:
 * User will be able to see if the product is on processing, has been shipped, picked, delivered or returned.
 
 
+
 8. **As a** User
 
 **I want to** be assured of a proper refund system
@@ -340,6 +347,7 @@ Operating Environment for Krishok Bangla is listed below:
 * User may get full refund if applicable
 
 
+
 9. **As a** User
 
 **I want to** get the latest updates regarding my order easily
@@ -351,6 +359,7 @@ Operating Environment for Krishok Bangla is listed below:
 * Users will also get notifications via mail in their devices.
 * Users can choose to continue or discontinue receiving mails.
 * Users can turn off notification for given time period.
+
 
 
 10. **As a** User
@@ -367,6 +376,7 @@ Operating Environment for Krishok Bangla is listed below:
 * Users will be able to see the individual prices of the crops and the total net price.
 
 
+
 11. **As an** Admin
 
 **I want to** create or edit blogs or articles
@@ -378,6 +388,7 @@ Operating Environment for Krishok Bangla is listed below:
 * Users will be able to read them and comment.
 * Admin can go through feedback given by users and take action accordingly.
 * Admin can see which User has commented on the article or the blog.
+
 
 
 12. **As a** User
