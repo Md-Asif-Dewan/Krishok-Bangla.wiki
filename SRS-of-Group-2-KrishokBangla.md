@@ -234,6 +234,7 @@ Operating Environment for Krishok Bangla is listed below:
 * User will receive a confirmation email if the registration executes perfectly.
 * User will see a message of successful account creation after validation.
 
+
 2. **As a** User
 
 **I want to** log in with my username and password
@@ -250,6 +251,7 @@ Operating Environment for Krishok Bangla is listed below:
 * System will note down the login attempts with time.
 * If the user attempts to log in unsuccessfully thrice in a day, he will get a warning message.
 
+
 3. **As a** Farmer
 
 **I want to** list all my available crop details into the marketplace
@@ -265,6 +267,7 @@ Operating Environment for Krishok Bangla is listed below:
 * Farmers will include the date the crop was harvested.
 * Buyers (Local Dealers or International) can view the crops listed in the marketplace along with the details.
 
+
 4. **As a** User
 
 **I want to** Search for crops available in the marketplace
@@ -276,6 +279,7 @@ Operating Environment for Krishok Bangla is listed below:
 * Users will be able to search by Crop Category or Type.
 * Users will be able to use filters while searching to make the search results more efficient.
 * Search Filters will include Search by Date, by Price, by Available Units, etc.
+
 
 5. **As a** User
 
@@ -291,6 +295,7 @@ Operating Environment for Krishok Bangla is listed below:
 * All the messages sent and received will be stored in the database for proof of fraud.
 * There will also be a button beside the crop details which will re-direct the user to send a mail to the seller in their Email ID.
 
+
 6. **As a** Buyer
 
 **I want to** Place an Order if the product matches my interest
@@ -303,6 +308,7 @@ Operating Environment for Krishok Bangla is listed below:
 * The product that the buyer placed an order for along with the quantity and the price will be Added to the Cart.
 * Buyer may place as many order as he wants from different farmers and for different crops.
 * Buyer will be able to see everything he ordered for in his Cart including the Unit price and the Quantity.
+
 
 7. **As a** Buyer
 
@@ -319,6 +325,7 @@ Operating Environment for Krishok Bangla is listed below:
 * A tick mark animation will show which processes of the order has been completed and which processes are yet to be completed.
 * User will be able to see if the product is on processing, has been shipped, picked, delivered or returned.
 
+
 8. **As a** User
 
 **I want to** be assured of a proper refund system
@@ -332,6 +339,7 @@ Operating Environment for Krishok Bangla is listed below:
 * User can receive the refund via provided payment method.
 * User may get full refund if applicable
 
+
 9. **As a** User
 
 **I want to** get the latest updates regarding my order easily
@@ -343,6 +351,7 @@ Operating Environment for Krishok Bangla is listed below:
 * Users will also get notifications via mail in their devices.
 * Users can choose to continue or discontinue receiving mails.
 * Users can turn off notification for given time period.
+
 
 10. **As a** User
 
@@ -357,6 +366,7 @@ Operating Environment for Krishok Bangla is listed below:
 * Users can clear all the items from their cart.
 * Users will be able to see the individual prices of the crops and the total net price.
 
+
 11. **As an** Admin
 
 **I want to** create or edit blogs or articles
@@ -369,7 +379,6 @@ Operating Environment for Krishok Bangla is listed below:
 * Admin can go through feedback given by users and take action accordingly.
 * Admin can see which User has commented on the article or the blog.
 
-Chapter 3: Requirements 10
 
 12. **As a** User
 
@@ -384,7 +393,7 @@ Chapter 3: Requirements 10
 * User will be able to view other User’s Comments.
 * If the user likes an article, then he/she can like or even can dislike the article.
 * User will be able to see how many likes or dislikes the article or the blog post got.
-.
+
 
 ## **3.2 Non Functional Requirements**
 
@@ -426,11 +435,13 @@ smoothly.
 **B2B:** Business-to-business (B2B), also called B-to-B, is a form of transaction between businesses, such as one
 involving a manufacturer and wholesaler, or a wholesaler and a retailer. Business-to-business refers to business
 that is conducted between companies, rather than between a company and individual consumer.
+
 **NID:** The National Identity Card (NID) is a compulsory identity document issued to every Bangladeshi
 citizen upon turning 18 years of age. The NID is a government issued photo ID just like the Bangladeshi
 Driver’s licence, which is also a bio-metric, microchip embedded, smart identity card. The NID is required by
 Bangladeshi citizens for multiple essential public services in the country, such as obtaining utility connections,
 as well as private services, such as opening bank accounts.
+
 **SRS:** SRS Stands for Software Requirements Specification. It is a description of a software system to be
 developed. The software requirements specification introduces the Project, gives an overall description about
 it and lays out functional and non-functional requirements of the Project. It may include a set of use cases that
