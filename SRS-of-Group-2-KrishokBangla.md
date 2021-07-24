@@ -1,86 +1,29 @@
 
-# **<p align="center">Software Requirements Specification**
+# **<p align="center">Software Requirements Specification for Krishok Bangla - A B2B Online Agricultural Marketplace**
 
-## **<p align="center">for**
+### **Prepared by:**
+<p>Nafis Khan, ID: 1712322642
+<p>Md. Asif Dewan, ID: 1811199042
+<p>Nazifa Muniat, ID: 1821658042
+<p>Erfan Mostafiz. ID: 1912734042
 
-# **<p align="center">Krishok Bangla - A B2B Online Agricultural Marketplace**
+<br/><br/>
 
-**<p align="center">Prepared by:**
-<p align="center">Nafis Khan, ID: 1712322642
-<p align="center">Md. Asif Dewan, ID: 1811199042
-<p align="center">Nazifa Muniat, ID: 1821658042
-<p align="center">Erfan Mostafiz. ID: 1912734042
+_North South University_ \
+_Software Engineering (CSE327)_ \
+_Section - 05_ \
+_9th July, 2021_
 
+***
 
-
-_<p align="center">North South University_
-_<p align="center">Software Engineering (CSE327)_
-
-
-
-<p align="center">Section - 05
-
-<p align="center">9th July, 2021
-
-
-
-# Contents
 
 **Revision History**
 
-**1 Introduction**
 
-1.1 Purpose . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
-
-1.2 Intended Audience . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
-
-1.3 Intended Use . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . 2
-
-1.4 Product Scope . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
-
-1.5 Risk Definition . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
-
-
-
-**2 Overall Description**
-
-2.1 User Classes and Characteristics . . . . . . . . . . . . . . . . . . . . . . . . . . .  . .  5
-
-2.2 User Needs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . 5
-
-2.3 Operating Environment . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   . . . . . . . 6
-
-2.4 Constraints . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
-
-2.5 Assumptions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
-
-
-
-**3 Requirements**
-
-3.1 Functional Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
-
-3.2 Non Functional Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . 10
-
-**Appendices 11**
-
-**A Glossary 12**
-
-1
-
-# Revision History
-
-Revision Date Author(s) Description
-1.0
-2.0
-3.0
-4.0
-
-2
-
+***
 # **Chapter 1**
 
-# **Introduction**
+## **Introduction**
 
 In a third world country like Bangladesh, agriculture is one of the largest sector. About 50 % of the population are employed in this sector and about 70 % people overall depend on agriculture for their livelihood. The average share of agriculture as a proportion of GDP is 29.65 % as of 2019. According to the World Bank, the total arable land in Bangladesh is 61.2 % of the total land area. 
 
@@ -137,8 +80,7 @@ Goal:
 3. This will enrich farmers knowledge about cultivating.
 4. This will ease the buying process of the dealers and would eliminate the hassles of offline traditional buying
 
-Chapter 1: Introduction 4
-***
+
 
 ## **1.5 Risk Definition**
 1. Too many server request is not controllable for the server.
@@ -147,11 +89,11 @@ Chapter 1: Introduction 4
 4. All the farmers might not have a smartphone or a computer to get access into the web page.
 5. There may be potential spammers and frauds in the marketplace.
 
-
+***
 
 # **Chapter 2**
 
-# **Overall Description**
+## **Overall Description**
 
 Krishok Bangla will be a dynamic website which will act as the online marketplace for buyers and sellers in
 Bangladesh. This will be a B2B online marketplace for buying or selling agricultural products. In our country
@@ -207,25 +149,23 @@ Operating Environment for Krishok Bangla is listed below:
 * Users are familiar with web browsing and can interact with the website
 * Users will trust the online marketplace and will be interested to buy agricultural products online.
 
-
+***
 
 
 # Chapter 3
 
 
-# Requirements
+## Requirements
 
 
 ## 3.1 Functional Requirements
 
 
-1. **As a** New User
+1. **As a** New User\
+   **I want to** register with all the information needed\
+   **so that,** the system can create my account and remember me and my data.
 
-**I want to** register with all the information needed
-
-**so that,** the system can create my account and remember me and my data.
-
-**Confirmation**
+   **Confirmation**
 * User will put his Full Name, Email ID, Password, Phone Number, Address, NID Card number, and a photo of the User - a clear picture that matches with the picture in NID.
 * User has to create a password and reconfirm it.
 * If two passwords are different then it will show an error text to the user.
@@ -236,13 +176,12 @@ Operating Environment for Krishok Bangla is listed below:
 
 
 
-2. **As a** User
 
-**I want to** log in with my username and password
-
-**so that,** I can get access into the system.
-
-**Confirmation**
+2. **As a** User\
+   **I want to** log in with my username and password\
+   **so that,** I can get access into the system.
+  
+   **Confirmation**
 * Users will get access to the features that their account permits them.
 * If the user doesn’t have an account yet then he has to register first.
 * If the user enters a wrong username or password then they will get an error text.
@@ -254,13 +193,11 @@ Operating Environment for Krishok Bangla is listed below:
 
 
 
-3. **As a** Farmer
+3. **As a** Farmer\
+   **I want to** list all my available crop details into the marketplace \
+   **so that,** Buyers can see all the Crop details and the price.
 
-**I want to** list all my available crop details into the marketplace
-
-**so that,** Buyers can see all the Crop details and the price.
-
-**Confirmation**
+   **Confirmation**
 * Only Authorized farmers who have verified accounts can add their product to the marketplace.
 * In the marketplace dashboard, Farmers will see "Add Product" Button where they will click.
 * Farmers have to include the category of the crop or the crop type.
@@ -271,13 +208,11 @@ Operating Environment for Krishok Bangla is listed below:
 
 
 
-4. **As a** User
+4. **As a** User \
+   **I want to** Search for crops available in the marketplace \
+   **so that,** I can proceed to Place Orders for the ones I am interested in.
 
-**I want to** Search for crops available in the marketplace
-
-**so that,** I can proceed to Place Orders for the ones I am interested in.
-
-**Confirmation**
+   **Confirmation**
 * Users will be able to search for Crops in the search bar in the Marketplace Dashboard.
 * Users will be able to search by Crop Category or Type.
 * Users will be able to use filters while searching to make the search results more efficient.
@@ -285,13 +220,11 @@ Operating Environment for Krishok Bangla is listed below:
 
 
 
-5. **As a** User
+5. **As a** User \
+   **I want to** Communicate with the buyer or the seller \
+   **so that,** I can get to know more about the product or the quality or ask for any special requirements.
 
-**I want to** Communicate with the buyer or the seller
-
-**so that,** I can get to know more about the product or the quality or ask for any special requirements.
-
-**Confirmation**
+   **Confirmation**
 * Users will be able to communicate via the Direct Message Option.
 * Buyers will be able to see Message option for the farmer in the marketplace beside the crop details.
 * Buyer will click on the Message button and a tab will pop-up.
@@ -301,13 +234,11 @@ Operating Environment for Krishok Bangla is listed below:
 
 
 
-6. **As a** Buyer
+6. **As a** Buyer \
+   **I want to** Place an Order if the product matches my interest \
+   **so that,** I can buy the desired amount of crops that I need
 
-**I want to** Place an Order if the product matches my interest
-
-**so that,** I can buy the desired amount of crops that I need
-
-**Confirmation**
+   **Confirmation**
 * From the marketplace Buyer will be able to Order for the crop he needs by clicking on "Order now" button
 * Buyer will have to mention the quantity that he needs.
 * The product that the buyer placed an order for along with the quantity and the price will be Added to the Cart.
@@ -316,13 +247,11 @@ Operating Environment for Krishok Bangla is listed below:
 
 
 
-7. **As a** Buyer
+7. **As a** Buyer \
+   **I want to** track my order \
+   **so that,** the system can give me enough information about my product / order after I have placed it.
 
-**I want to** track my order
-
-**so that,** the system can give me enough information about my product / order after I have placed it.
-
-**Confirmation**
+   **Confirmation**
 * User will place order by completing all the necessary steps.
 * User will get an order id after creating a successful order.
 * If the order has not been created properly, user will not get any order id.
@@ -333,13 +262,11 @@ Operating Environment for Krishok Bangla is listed below:
 
 
 
-8. **As a** User
+8. **As a** User \
+   **I want to** be assured of a proper refund system \
+   **so that,** I can get my money back, if any type of cancellation occurs.
 
-**I want to** be assured of a proper refund system
-
-**so that,** I can get my money back, if any type of cancellation occurs.
-
-**Confirmation**
+   **Confirmation**
 * Users will be able to cancel their orders within 72 hours.
 * Users will get confirmation message by the system before confirming any cancellation.
 * If user doesn’t receive the ordered item in given time period, the system will provide him a refund form.
@@ -348,13 +275,11 @@ Operating Environment for Krishok Bangla is listed below:
 
 
 
-9. **As a** User
+9. **As a** User \
+   **I want to** get the latest updates regarding my order easily \
+   **so that,** I can keep myself updated.
 
-**I want to** get the latest updates regarding my order easily
-
-**so that,** I can keep myself updated.
-
-**Confirmation**
+   **Confirmation**
 * Users will be able to see notifications (if any) through their profile in the Notifications tab in the dashboard denoted by a "Bell" Icon.****
 * Users will also get notifications via mail in their devices.
 * Users can choose to continue or discontinue receiving mails.
@@ -362,13 +287,11 @@ Operating Environment for Krishok Bangla is listed below:
 
 
 
-10. **As a** User
+10. **As a** User \
+    **I want to** have a list of all the items I selected in one place \
+    **so that,** I can see all the items I am interested to buy, their individual prices and have a total amount.
 
-**I want to** have a list of all the items I selected in one place
-
-**so that,** I can see all the items I am interested to buy, their individual prices and have a total amount.
-
-**Confirmation**
+   **Confirmation**
 * Users will be able to add any item to a cart.
 * Users can remove any selected item from the cart.
 * Users can preview their cart at anytime.
@@ -377,13 +300,11 @@ Operating Environment for Krishok Bangla is listed below:
 
 
 
-11. **As an** Admin
+11. **As an** Admin \
+    **I want to** create or edit blogs or articles \
+    **so that,** I can provide updated news and articles regarding agriculture to users of the application
 
-**I want to** create or edit blogs or articles
-
-**so that,** I can provide updated news and articles regarding agriculture to users of the application
-
-**Confirmation**
+   **Confirmation**
 * There will be a separate "Blogs and Articles" section where Admin will get access to post, edit or delete blogs and articles related to agricultural stuff.
 * Users will be able to read them and comment.
 * Admin can go through feedback given by users and take action accordingly.
@@ -391,13 +312,11 @@ Operating Environment for Krishok Bangla is listed below:
 
 
 
-12. **As a** User
+12. **As a** User \
+    **I want to** go through different articles or blogs \
+    **so that,** I can get some information about on-going production or sale and also keep myself updated about agriculture in Bangladesh.
 
-**I want to** go through different articles or blogs.
-
-**so that,** I can get some information about on-going production or sale and also keep myself updated about agriculture in Bangladesh.
-
-**Confirmation**
+   **Confirmation**
 * In the "Blogs and Articles" section, users will be able to get access to read blogs and articles related
 * to agriculture, farming and the marketplace.
 * User will be able to leave feedback in the form of comments.
@@ -405,7 +324,7 @@ Operating Environment for Krishok Bangla is listed below:
 * If the user likes an article, then he/she can like or even can dislike the article.
 * User will be able to see how many likes or dislikes the article or the blog post got.
 
-
+<br/><br/>
 ## **3.2 Non Functional Requirements**
 
 **Performance Requirements**
@@ -436,12 +355,9 @@ smoothly.
 * System use must not cause any harm to human users.
 
 
-# **<p align="center">Appendices**
-
-
 # Appendix A
 
-# Glossary
+## Glossary
 
 **B2B:** Business-to-business (B2B), also called B-to-B, is a form of transaction between businesses, such as one
 involving a manufacturer and wholesaler, or a wholesaler and a retailer. Business-to-business refers to business
