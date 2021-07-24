@@ -1,13 +1,16 @@
 
-# **<p align="center">Software Requirements Specification for Krishok Bangla - A B2B Online Agricultural Marketplace**
+# **<p align ="center">Software Requirements Specification </b><br> for </b><br> Krishok Bangla - A B2B Online Agricultural Marketplace**
 
-### **Prepared by:**
+
+### Prepared by:
 <p>Nafis Khan, ID: 1712322642
 <p>Md. Asif Dewan, ID: 1811199042
 <p>Nazifa Muniat, ID: 1821658042
 <p>Erfan Mostafiz. ID: 1912734042
 
-<br/><br/>
+
+</b><br>
+
 
 _North South University_ \
 _Software Engineering (CSE327)_ \
@@ -291,7 +294,7 @@ Operating Environment for Krishok Bangla is listed below:
     **I want to** have a list of all the items I selected in one place \
     **so that,** I can see all the items I am interested to buy, their individual prices and have a total amount.
 
-   **Confirmation**
+    **Confirmation**
 * Users will be able to add any item to a cart.
 * Users can remove any selected item from the cart.
 * Users can preview their cart at anytime.
@@ -304,7 +307,7 @@ Operating Environment for Krishok Bangla is listed below:
     **I want to** create or edit blogs or articles \
     **so that,** I can provide updated news and articles regarding agriculture to users of the application
 
-   **Confirmation**
+    **Confirmation**
 * There will be a separate "Blogs and Articles" section where Admin will get access to post, edit or delete blogs and articles related to agricultural stuff.
 * Users will be able to read them and comment.
 * Admin can go through feedback given by users and take action accordingly.
@@ -316,7 +319,7 @@ Operating Environment for Krishok Bangla is listed below:
     **I want to** go through different articles or blogs \
     **so that,** I can get some information about on-going production or sale and also keep myself updated about agriculture in Bangladesh.
 
-   **Confirmation**
+    **Confirmation**
 * In the "Blogs and Articles" section, users will be able to get access to read blogs and articles related
 * to agriculture, farming and the marketplace.
 * User will be able to leave feedback in the form of comments.
