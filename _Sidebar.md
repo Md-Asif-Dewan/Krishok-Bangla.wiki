@@ -1,1 +1,1 @@
-[PDF of the SRS_of_Group_2_KrishokBangla](https://drive.google.com/file/d/1vmq01qjkGz7dt6OVSDEuQOwdu-vHDyKp/view?usp=sharing)
+[SRS_of_Group_2_KrishokBangla](https://drive.google.com/file/d/1vmq01qjkGz7dt6OVSDEuQOwdu-vHDyKp/view?usp=sharing)
