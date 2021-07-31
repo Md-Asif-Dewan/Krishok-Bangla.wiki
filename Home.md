@@ -1,1 +1,1 @@
-Welcome to the Krishok-Bangla wiki!
+Welcome to the GitHub Wiki of our Web-based Agricultural Marketplace "Krishok-Bangla"
