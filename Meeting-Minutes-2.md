@@ -1,6 +1,6 @@
-> Date/Location: 30-July-2021, Google meet
-> Attendees: Asif Dewan (AD), Nazifa Muniat (NM), Erfan Mostafiz (EM), Nafis Khan (NK)
-> Start Time: 04:30 PM
+> Date/Location: 30-July-2021, Google meet \
+> Attendees: Asif Dewan (AD), Nazifa Muniat (NM), Erfan Mostafiz (EM), Nafis Khan (NK) \
+> Start Time: 04:30 PM \
 > End Time: 05:40 PM
 
 # Decisions:
