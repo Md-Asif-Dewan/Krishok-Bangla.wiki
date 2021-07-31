@@ -14,4 +14,14 @@
 * Complete Database Schema.
 * Complete the draft UI Design (Front-end) of each feature.
 
+| **Actions**  | **Allocated Team Member(s)** | **Deadline**
+|   :---:    |   :---:    |   :---:   
+| UI Design | EM, AD | 02/08/2021
+| Database Schema Design | NM, NK | 03/08/2021 
+| Use Case Diagram | EM | 31/07/2021
+| Extended Use Case - Login & Registration | NM | 02/08/2021
+| Extended Use Case – Marketplace Listing, Crop Search, Add to Cart | AD | 02/08/2021
+| Extended Use Case – Place Order & Track Order | EM | 02/08/2021
+| Extended Use Case – Communication, Post/Edit Blogs (Admin) & Read Blogs (User) | NK | 02/08/2021
+
 
