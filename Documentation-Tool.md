@@ -9,7 +9,6 @@ Link : [Using JSDoc](https://www.youtube.com/watch?v=YK-GurROGIg)
 
 ## Source Code Documentation Example :
 ### Source Code : <br/>
-![Source Code](https://drive.google.com/file/d/10OyEceJ5GKGwLh2xPFpH21kNDbZdNlh8/view?usp=sharing)
+![](https://github.com/Asif-Dewan/Krishok-Bangla/blob/main/wiki_image/source_code.jpg)
 ### HTML Documentation : <br/>
-![HTML Documentation](https://drive.google.com/file/d/1COUtGBB6QcCiFkCRESkR8_f3CgAnaAAZ/view?usp=sharing)
-
+![](https://github.com/Asif-Dewan/Krishok-Bangla/blob/main/wiki_image/HTML_Documentation.png)
