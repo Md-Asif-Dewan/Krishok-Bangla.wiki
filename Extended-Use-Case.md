@@ -30,7 +30,7 @@
 **Actor** :Farmers, Dealers
 
 **Scenario**:
-1. Input User name, ID, password, confirm password, phone number, address, role, NID, email and date of birth
+1. Input User name, ID, password, confirm password, phone number, address, role, NID and email .
 2. Check User ID unique or not.
 3. Store account into database.
 4. Farmers can sell their products by registering themselves.
@@ -44,7 +44,7 @@
 
 **Precondition**:
 1. URL of "Registration" hyperlink page
-2. Farmer and dealers must have valid and current physical address, full name, ID, password,  phone number, role, NID, email and date of birth
+2. Farmer and dealers must have valid and current physical address, full name, ID, password,  phone number, role, NID and email 
 3. Farmers and dealers have a device with internet connectivity
 
 **Post Condition**:
