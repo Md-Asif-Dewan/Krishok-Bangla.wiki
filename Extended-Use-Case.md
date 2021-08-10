@@ -1,0 +1,53 @@
+# Title: Login
+**Actor**: Farmers, Dealers and Admin
+
+**Scenario:**
+1. Farmers, Buyers and Admin want to use the webpage
+2. Enter their username and password 
+3. Press login button
+4. Save ID and password.
+5. Remember password.
+ 
+
+**Exception:**
+ 1. User is not registered.
+ 2. Required page not found.
+
+**Precondition:**
+1. URL of login page from web browser.
+2. Farmers and Dealers are registered
+3. Farmers and Dealers have a device with internet connectivity
+4. Admin can directly log into the webpage
+5. Admin can change admin’s information or assign a new admin.
+
+
+**Postcondition:**
+1. Successful: Farmers, Dealers, Admin logging into the system
+2. Unsuccessful: Due to network error or internet connectivity farmers, Dealers and admin are unable to log in.
+3. Exception: Redirect the unregistered users to the register page.
+
+# Title: Create New Account
+**Actor** :Farmers, Dealers
+
+**Scenario**:
+1. Input User name, ID, password, confirm password, phone number, address, role, NID, email and date of birth
+2. Check User ID unique or not.
+3. Store account into database.
+4. Farmers can sell their products by registering themselves.
+5. Dealers can buy products by registering themselves.
+
+**Exception**:
+1. Required page not found
+2. If the entered fields are not correct
+3. An error message will be displayed(fill each field with correct data)
+4. Redirect the registration page with error message
+
+**Precondition**:
+1. URL of "Registration" hyperlink page
+2. Farmer and dealers must have valid and current physical address, full name, ID, password,  phone number, role, NID, email and date of birth
+3. Farmers and dealers have a device with internet connectivity
+
+**Post Condition**:
+1. Successful: After providing all details, the Farmer should be provided secure access to the webpage by means of some Login credentials.
+2. Unsuccessful: Stay in same page, don't create any user account by showing error massage
+3. Exception: Stay in same page if possible.
