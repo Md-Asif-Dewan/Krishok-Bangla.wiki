@@ -2,7 +2,7 @@
 **Actor**: Farmers, Dealers and Admin
 
 **Scenario:**
-1. Farmers, Buyers and Admin want to use the webpage
+1. Farmers, Dealers and Admin want to use the webpage
 2. Enter their username and password 
 3. Press login button
 4. Save ID and password.
@@ -21,9 +21,9 @@
 5. Admin can change admin’s information or assign a new admin.
 
 
-**Postcondition:**
+**Post Condition:**
 1. Successful: Farmers, Dealers, Admin logging into the system
-2. Unsuccessful: Due to network error or internet connectivity farmers, Dealers and admin are unable to log in.
+2. Unsuccessful: Due to network error or internet connectivity Farmers, Dealers and Admin are unable to log in.
 3. Exception: Redirect the unregistered users to the register page.
 
 # Title: Create New Account
