@@ -7,4 +7,4 @@
 
 
 ## BLOG
-https://github.com/Asif-Dewan/Krishok-Bangla/blob/main/wiki_image/Blog.jpg
+![](https://github.com/Asif-Dewan/Krishok-Bangla/blob/main/wiki_image/Blog.jpg)
