@@ -54,21 +54,21 @@
 
 
 # Title: ORDER
-**Actor** : User , admin
+**Actor** : User , Admin
 
 **Scenario** :
-1. User have to add products to cart to proceed to order
-2. User have to set quantity to get total price 
-3. User can remove from cart
-4. User have to input Name, Phone number and Address as shipping details
-5. User have to confirm order to proceed 
+1. User have to add products to cart to proceed to order.
+2. User have to set quantity to get total price. 
+3. User can remove from cart.
+4. User have to input Name, Phone number and Address as shipping details.
+5. User have to confirm order to proceed. 
 6. Admin can see created.
 
 **Exception** :
-1. Required page not found
-2. If the entered fields are not correct or empty
-3. An error message will be displayed (fill each field with correct data)
-4. Redirect order page with error message
+1. Required page not found.
+2. If the entered fields are not correct or empty.
+3. An error message will be displayed (fill each field with correct data).
+4. Redirect order page with error message.
 
 **Precondition** :
 1. Users should have devices that support internet service.
@@ -77,7 +77,29 @@
 4. User have to logged into the system for ordering.
 
 **Post Condition** :
-1. Successful: After providing all details, the user will get to see confirmation window
-2. Unsuccessful: Stays in same page, indicating errors
-3. Exception: Stay in same page if possible.
+1. Successful : After providing all details, the user will get to see confirmation window.
+2. Unsuccessful : Stays in same page, indicating errors.
+3. Exception : Stay in same page if possible.
 
+# Title: BLOG
+**Actor** : User , Admin
+
+**Scenario** :
+1. User can read blogs.
+2. Admin can post blogs.
+3. Admin can edit, delete blogs.
+
+**Exception** :
+1. Required page not found.
+2. An error message will be displayed if the blog is not available.
+3. Redirect to blog page starting with error message.
+
+**Precondition** :
+1. Users should have devices that support internet service.
+2. Users should have internet connection.
+3. Admin must post readable blogs.
+
+**Post Condition** :
+1. Successful : User can read blogs.
+2. Unsuccessful : User will get errors and push back to starting page.
+3. Exception : Stay in same page.
