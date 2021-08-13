@@ -52,7 +52,32 @@
 2. Unsuccessful: Stay in same page, don't create any user account by showing error massage
 3. Exception: Stay in same page if possible.
 
+# Title: Marketplace
+**Actor**: Farmers, Dealers
 
+**Scenario:**
+1. Farmers post their products into the marketplace.
+2. Dealers searches desired product by the search bar.
+3. System views all the available products. 
+4. Dealers add different products into the cart.
+ 
+
+**Exception:**
+1. Required page not found.
+2. An error message will be displayed if the product is not available.
+
+
+**Precondition:**
+1. URL of "Marketplace" page from web browser.
+2. Farmers and Dealers are registered
+3. Farmers and Dealers have a device with internet connectivity
+4. Farmers and Dealers are familiar with the interface.
+
+
+**Post Condition:**
+1. Successful: Searched product has been found
+2. Unsuccessful: Due to network error or internet connectivity Farmers, Dealers and Admin are unable to view products.
+3. Exception: Staying in the same page.
 # Title: ORDER
 **Actor** : User , Admin
 
@@ -103,3 +128,5 @@
 1. Successful : User can read blogs.
 2. Unsuccessful : User will get errors and push back to starting page.
 3. Exception : Stay in same page.
+
+
