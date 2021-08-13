@@ -57,9 +57,10 @@
 
 **Scenario:**
 1. Farmers post their products into the marketplace.
-2. Dealers searches desired product by the search bar.
-3. System views all the available products. 
-4. Dealers add different products into the cart.
+2. Farmers add a recent good quality picture of the crop.
+3. Farmers inputs the price per unit in BDT.
+4 Dealers add desired products into the cart.
+5 System displays all the available products. 
  
 
 **Exception:**
@@ -75,9 +76,36 @@
 
 
 **Post Condition:**
-1. Successful: Searched product has been found
+1. Successful: Page has been loaded successfully.
 2. Unsuccessful: Due to network error or internet connectivity Farmers, Dealers and Admin are unable to view products.
 3. Exception: Staying in the same page.
+
+# Title: Search For Crops
+**Actor**: Dealers, System
+
+**Scenario:**
+1. Dealers search their desired products from the marketplace.
+2. System validates the dealers request.  
+3. System displays the product. 
+ 
+
+**Exception:**
+1. Required page not found.
+2. An error message will be displayed if the product is not available.
+
+
+**Precondition:**
+1. URL of "Marketplace" page from web browser.
+2. Farmers and Dealers are registered
+3. Farmers and Dealers have a device with internet connectivity
+4. Farmers and Dealers are familiar with the interface.
+
+
+**Post Condition:**
+1. Successful: Searched product has been found.
+2. Unsuccessful: Due to network error or internet connectivity Farmers, Dealers and Admin are unable to view products.
+3. Exception: Staying in the same page.
+
 # Title: ORDER
 **Actor** : User , Admin
 
@@ -105,6 +133,34 @@
 1. Successful : After providing all details, the user will get to see confirmation window.
 2. Unsuccessful : Stays in same page, indicating errors.
 3. Exception : Stay in same page if possible.
+
+
+# Title: Add To Cart
+**Actor** : User, system
+
+**Scenario** :
+1. Users will add any item to a cart.
+2. Users will remove any unnecessary items from the cart.
+3. Users can preview their cart at anytime.
+4. Users can clear all the items from their cart.
+5. Users will be able to see the individual prices of the crops and the total net price.
+6. System updates the cart.
+
+**Exception** :
+1. Required page not found.
+2. User not registered.
+
+**Precondition** :
+1. User must be registered
+2. Users should have devices that support internet service.
+3. Users should have internet connection.
+4. User must be capable of understanding English.
+
+**Post Condition** :
+1. Successful : System updated the cart successfully.
+2. Unsuccessful : Due to system error or internet connectivity cart is not updated
+3. Exception : Stay in same page if possible.
+
 
 # Title: BLOG
 **Actor** : User , Admin
