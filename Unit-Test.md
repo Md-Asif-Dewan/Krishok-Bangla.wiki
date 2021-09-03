@@ -19,3 +19,30 @@ A test case or a unit test is used to define the expected behavior of the code a
 
 ### Getting Started
 Add Mocha and Chai packages to the package.json by running the following Commands in the terminal:
+```
+npm install mocha chai --save-dev
+```
+Install chai-http package:
+```
+npm install chai-http --save-dev
+```
+Mocha.js automatically looks for tests inside the test directory of your project. Create this directory in your project root:
+``` 
+mkdir test 
+```
+Inititalize the application using the following command line/terminal prompts which will create the package.json file:
+```
+npn init
+```
+Just Enter through the questions asked next.
+As we are using Mocha, so in the package.json file edit the following in the "scripts":
+```
+"scripts": {
+    "test": "mocha"
+}
+```
+And keep the rest of the package as it is.
+
+
+
+
