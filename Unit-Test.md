@@ -1,4 +1,4 @@
-# Testing Tool: [Mocha](https://mochajs.org/) and [Chai](https://www.chaijs.com/)\
+# Testing Tool: [Mocha](https://mochajs.org/) and [Chai](https://www.chaijs.com/)
 ###  **Overview**
 Mocha.js is an open-source JavaScript test framework that runs on Node.js and in the browser. It is]s designed for testing both synchronous and asynchronous code with a very simple interface. It provides functions that execute in a specific order and logs the results in the terminal window. It also cleans the state of the software being tested to ensure that test cases run independently of each other. 
 
