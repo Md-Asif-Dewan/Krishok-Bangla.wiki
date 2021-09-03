@@ -18,7 +18,7 @@ A test case or a unit test is used to define the expected behavior of the code a
 * Is compatible with most web browsers
 
 ### Getting Started
-Add Mocha and Chai packages to the package.json by running the following Commands in the terminal:
+Install Mocha and Chai by running the following Commands in the terminal:
 ```
 npm install mocha chai --save-dev
 ```
