@@ -45,6 +45,12 @@ And keep the rest of the package as it is:
 ![](https://github.com/Asif-Dewan/Krishok-Bangla/blob/main/wiki_image/Package.json.png)
 
 ### Testing Example
+Sample program to test:<br/>
+![](https://github.com/Asif-Dewan/Krishok-Bangla/blob/main/wiki_image/Testing%20Example.js.png)
 
+Sample Test Case:<br/>
+![](https://github.com/Asif-Dewan/Krishok-Bangla/blob/main/wiki_image/TestCase%20Example.js.png)
 
+Result in Terminal:<br/>
+![](https://github.com/Asif-Dewan/Krishok-Bangla/blob/main/wiki_image/TestResult1.png)
 
