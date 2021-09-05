@@ -10,6 +10,6 @@ Link : [Using JSDoc](https://www.youtube.com/watch?v=YK-GurROGIg)
 
 ## Source Code Documentation Example :
 ### Source Code : <br/>
-![](https://github.com/Asif-Dewan/Krishok-Bangla/blob/main/wiki_image/source_code.jpg)
+![Src code Documentation](https://github.com/Asif-Dewan/Krishok-Bangla/blob/main/public/images/documentation1.png)
 ### HTML Documentation : <br/>
-![](https://github.com/Asif-Dewan/Krishok-Bangla/blob/main/wiki_image/HTML_Documentation.png)
+![HTML Documentation Output](https://github.com/Asif-Dewan/Krishok-Bangla/blob/main/public/images/HTML%20Documentation.png)
