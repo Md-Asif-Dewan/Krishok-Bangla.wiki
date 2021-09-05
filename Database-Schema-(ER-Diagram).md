@@ -1,1 +1,1 @@
-![ER Diagram](https://github.com/Asif-Dewan/Krishok-Bangla/blob/main/wiki_image/ER%20Diagram.png)
+![ER Diagram](https://github.com/Asif-Dewan/Krishok-Bangla/blob/main/public/images/ER%20Diagram.png)
