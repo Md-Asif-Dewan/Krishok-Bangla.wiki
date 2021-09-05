@@ -1,26 +1,26 @@
 # UI Design
 
 ### WELCOME :
-![](https://github.com/Asif-Dewan/Krishok-Bangla/blob/main/wiki_image/Welcome.jpg)
+![Home Page](https://github.com/Asif-Dewan/Krishok-Bangla/blob/main/public/images/Welcome.jpg)
 
 
 ### LOGIN : 
-![](https://github.com/Asif-Dewan/Krishok-Bangla/blob/main/wiki_image/Login.jpg)
+![Login Page](https://github.com/Asif-Dewan/Krishok-Bangla/blob/main/public/images/Login.jpg)
 
 
 ### REGISTRATION :
-![](https://github.com/Asif-Dewan/Krishok-Bangla/blob/main/wiki_image/Registration.jpg)
+![Registration page](https://github.com/Asif-Dewan/Krishok-Bangla/blob/main/public/images/Registration.jpg)
 
+### MARKET PLACE : 
+![Marketplace](https://github.com/Asif-Dewan/Krishok-Bangla/blob/main/public/images/marketplaceKB.jpg)
 
 ### ORDER :
-![](https://github.com/Asif-Dewan/Krishok-Bangla/blob/main/wiki_image/ORDER.jpg)
+![Order](https://github.com/Asif-Dewan/Krishok-Bangla/blob/main/public/images/ORDER.jpg)
 
-![](https://github.com/Asif-Dewan/Krishok-Bangla/blob/main/wiki_image/Order_Confirmation.jpg)
+![OrderConfirmation](https://github.com/Asif-Dewan/Krishok-Bangla/blob/main/public/images/Order_Confirmation.jpg)
 
 
 ### BLOG :
-![](https://github.com/Asif-Dewan/Krishok-Bangla/blob/main/wiki_image/Blog.jpg)
+![Blog](https://github.com/Asif-Dewan/Krishok-Bangla/blob/main/public/images/Blog.jpg)
 
 
-### MARKET PLACE : 
-![](https://github.com/Asif-Dewan/Krishok-Bangla/blob/93bc101f4a3533fb9a7e75c7e831937eca6475e8/wiki_image/marketplaceKB.jpg)
